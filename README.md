@@ -5,17 +5,6 @@ It demonstrates OOP concepts: `class`, `__init__`, `__str__`, `deposit()` and `w
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
 ![OOP](https://img.shields.io/badge/Paradigm-OOP-green)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
-## 📋 Table of Contents
-- [About](#-about-the-project)
-- [Features](#-features)
-- [Project Structure](#-project-structure)
-- [Requirements](#-requirements)
-- [Installation & Usage](#-installation--usage)
-- [Code Overview](#-code-overview)
-- [Example Run](#-example-run)
-- [Withdrawal Logic](#-withdrawal-logic)
-- [Future Improvements](#-future-improvements)
-- [License & Author](#-license--author)
 ## 📖 About the Project
 This notebook implements a `BankAccount` class that stores **owner name** and **balance**,
 and supports basic banking operations: **deposit** and **withdrawal**.
@@ -37,17 +26,6 @@ Bank-Account/
 ## ⚙️ Requirements
 - Python `>= 3.8`
 - Jupyter Notebook / JupyterLab / VS Code with Python extension
-## 🚀 Installation & Usage
-1. Clone the repository:
-```bash
-git clone https://github.com/NazaninFereydouniF/Bank-Account
-cd bank-account
-```
-2. Launch Jupyter:
-```bash
-jupyter notebook "Bank Account.ipynb"
-```
-3. Run all cells top to bottom to create accounts and test transactions.
 ## 🧠 Code Overview
 ### Class: `BankAccount`
 ```python
@@ -103,6 +81,5 @@ Funding is Unavailable!
 - [ ] Validate negative / zero amounts for deposit and withdraw
 - [ ] Add `transfer()` method between accounts
 - [ ] Save accounts to CSV / JSON and convert to `bank_account.py` module
-## 📄 License & Author
-Released under the **MIT License**. Free to use, modify and share.
+
 Created for Python OOP practice with Jupyter Notebook. If useful, please ⭐ star the repo!
