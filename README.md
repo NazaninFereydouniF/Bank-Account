@@ -4,7 +4,7 @@ It demonstrates OOP concepts: `class`, `__init__`, `__str__`, `deposit()` and `w
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
 ![OOP](https://img.shields.io/badge/Paradigm-OOP-green)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
+
 ## 📖 About the Project
 This notebook implements a `BankAccount` class that stores **owner name** and **balance**,
 and supports basic banking operations: **deposit** and **withdrawal**.
